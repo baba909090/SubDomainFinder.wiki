@@ -12,25 +12,9 @@ dnsx :- https://github.com/projectdiscovery/dnsx
 httpx :- https://github.com/projectdiscovery/httpx
 
 **Architecture & Flow**
-          [subfinder]
-             ↓
-          [crt.sh]
-             ↓
-        [CertSpotter]
-             ↓
-     ┌───────────────┐
-     │ Combined list │
-     └───────────────┘
-             ↓
-        [dnsx] for DNS resolution
-             ↓
-       [httpx] for HTTP probing
+        
+![image](https://github.com/user-attachments/assets/4009eff0-208a-48b0-ad25-6d72d99ae43e)
 
-** Output Structure**
-results_example.com/
-├── subfinder.txt        ← Passive from Subfinder
-├── crtsh.txt            ← Passive from crt.sh
-├── certspotter.txt      ← Passive from CertSpotter
-├── all.txt              ← Combined and deduplicated
-├── resolved.txt         ← DNS-resolved subdomains
-└── active_http.txt      ← Live HTTP services
+**Output Structure**
+
+![image](https://github.com/user-attachments/assets/9515a463-31bd-4089-8dd6-de563f98c694)
